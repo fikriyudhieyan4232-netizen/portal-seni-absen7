@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda Pameran — Institut Seni dan Budaya Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1240px] mx-auto px-page-desktop h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-gutter-md">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="text-primary shrink-0">
+          <rect x="2" y="2" width="28" height="28" rx="2" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="16" cy="16" r="5" stroke="#C29B38" stroke-width="1.5"/>
+          <path d="M16 4V11M16 21V28M4 16H11M21 16H28" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface leading-tight">Institut Seni &amp; Budaya Nusantara</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Portal Akademik &amp; Galeri</span>
+        </div>
+      </a>
+      <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-xl">
+        <a href="../beranda-desktop/BerandaDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-primary">Beranda</a>
+        <a href="../galeri-karya-desktop/GaleriKaryaDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-primary">Galeri Karya</a>
+        <a href="../agenda-pameran-desktop/AgendaPameranDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-primary border-b-2 border-primary pb-1">Agenda Pameran</a>
+        <a href="../daftar-berita-desktop/DaftarBeritaDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-primary">Berita</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1240px] w-full mx-auto px-page-desktop py-section-lg flex flex-col gap-gutter-xl">
+    <div class="flex flex-col gap-gutter-md border-b border-outline-variant pb-gutter-xl">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-1 bg-gold-accent inline-block"></span>
+        <span data-design-text-token="label-md" class="font-body text-label-md text-secondary uppercase tracking-widest">Kalender Kuratorial 2026</span>
+      </div>
+      <h1 data-design-text-token="display-md" class="font-headline text-display-md text-on-surface">Agenda Pameran</h1>
+      <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose">
+        Rangkaian pameran seni rupa, kriya, dan arsip budaya yang diselenggarakan di lingkungan galeri kampus dan terbuka untuk umum.
+      </p>
+    </div>
+
+    <div class="flex flex-col gap-gutter-lg">
+      <!-- Pameran 1: Berlangsung -->
+      <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-3">
+          <img src="images/poster_pameran_jejak.jpg" alt="Poster Pameran Jejak Terakota" class="w-full aspect-[3/4] object-cover rounded-sm border border-outline-variant" />
+        </div>
+        <div class="col-span-6 flex flex-col gap-gutter-sm">
+          <div>
+            <span data-component-id="badge-berlangsung" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-variant text-primary">
+              <span data-design-text-token="label-sm" class="text-label-sm">Berlangsung</span>
+            </span>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Jejak Terakota: Dialog Tanah &amp; Api</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Pameran tahunan Program Studi Kriya Nusantara yang menghimpun 32 karya keramik, patung tanah liat, dan instalasi terakota kontemporer.
+          </p>
+          <div class="flex items-center gap-gutter-xl pt-gutter-xs text-on-surface-variant">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">15 Des 2026 – 15 Jan 2027</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Galeri Pamer Utama, Sayap Timur</span>
+          </div>
+        </div>
+        <div class="col-span-3 flex justify-end">
+          <a href="../detail-pameran-desktop/DetailPameranDesktop.html" class="inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md rounded-sm font-body hover:bg-primary-container">
+            <span data-design-text-token="label-lg" class="text-label-lg">Lihat Detail Pameran</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Pameran 2: Akan Datang -->
+      <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-3">
+          <img src="images/karya_tenun_ikat.jpg" alt="Pameran Benang Merah" class="w-full aspect-[3/4] object-cover rounded-sm border border-outline-variant" />
+        </div>
+        <div class="col-span-6 flex flex-col gap-gutter-sm">
+          <div>
+            <span data-component-id="badge-akan-datang" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container">
+              <span data-design-text-token="label-sm" class="text-label-sm">Akan Datang</span>
+            </span>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Benang Merah: Retrospektif Tenun Nusantara</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Menampilkan koleksi tenun ikat pewarna alam dari Nusa Tenggara, Kalimantan, dan Sulawesi beserta demonstrasi alat tenun tradisional.
+          </p>
+          <div class="flex items-center gap-gutter-xl pt-gutter-xs text-on-surface-variant">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">10–28 Feb 2027</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Paviliun Kriya Lantai 2</span>
+          </div>
+        </div>
+        <div class="col-span-3 flex justify-end">
+          <a href="../detail-pameran-desktop/DetailPameranDesktop.html" class="inline-flex items-center gap-gutter-sm bg-surface-container-lowest text-on-surface border border-outline-variant px-gutter-lg py-gutter-md rounded-sm font-body hover:border-primary hover:text-primary">
+            <span data-design-text-token="label-lg" class="text-label-lg">Lihat Detail Pameran</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- Pameran 3: Selesai -->
+      <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-3">
+          <img src="images/karya_instalasi_bambu.jpg" alt="Pameran Tugas Akhir Angkatan LXII" class="w-full aspect-[3/4] object-cover rounded-sm border border-outline-variant" />
+        </div>
+        <div class="col-span-6 flex flex-col gap-gutter-sm">
+          <div>
+            <span data-component-id="badge-selesai" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant">
+              <span data-design-text-token="label-sm" class="text-label-sm">Selesai</span>
+            </span>
+          </div>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Pameran Tugas Akhir Angkatan LXII</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+            Eksposisi karya tugas akhir sarjana seni rupa dan desain komunikasi visual yang mengulas ruang kota, ekologi, dan memori budaya.
+          </p>
+          <div class="flex items-center gap-gutter-xl pt-gutter-xs text-on-surface-variant">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">2–20 Nov 2026</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm">Aula Seni Rupa &amp; Taman Patung</span>
+          </div>
+        </div>
+        <div class="col-span-3 flex justify-end">
+          <a href="../detail-pameran-desktop/DetailPameranDesktop.html" class="inline-flex items-center gap-gutter-sm bg-surface-container-lowest text-on-surface border border-outline-variant px-gutter-lg py-gutter-md rounded-sm font-body hover:border-primary hover:text-primary">
+            <span data-design-text-token="label-lg" class="text-label-lg">Lihat Arsip</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="bg-inverse-surface text-inverse-on-surface border-t border-outline-variant">
+    <div class="max-w-[1240px] mx-auto px-page-desktop py-section-sm">
+      <div class="grid grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
+        <div class="col-span-5 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-inverse-on-surface">Institut Seni dan Budaya Nusantara</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-inverse-on-surface opacity-80 max-w-sm">
+            Jl. Kawung Raya No. 18, Yogyakarta 55141. Pusat pendidikan seni tinggi dan galeri pamer publik.
+          </p>
+          <p data-design-text-token="mono-md" class="font-mono text-mono-md text-inverse-on-surface opacity-80 tabular-nums">
+            (0274) 551-820 • humas@isb.ac.id
+          </p>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-gold-accent uppercase">Navigasi</span>
+          <a href="../beranda-desktop/BerandaDesktop.html" data-design-text-token="body-sm" class="font-body text-body-sm hover:underline">Beranda</a>
+          <a href="../galeri-karya-desktop/GaleriKaryaDesktop.html" data-design-text-token="body-sm" class="font-body text-body-sm hover:underline">Galeri Karya</a>
+          <a href="../agenda-pameran-desktop/AgendaPameranDesktop.html" data-design-text-token="body-sm" class="font-body text-body-sm hover:underline">Agenda Pameran</a>
+          <a href="../daftar-berita-desktop/DaftarBeritaDesktop.html" data-design-text-token="body-sm" class="font-body text-body-sm hover:underline">Berita Kampus</a>
+        </div>
+        <div class="col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-gold-accent uppercase">Jam Kunjungan Galeri</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm">Selasa – Minggu: 09.00 – 17.00 WIB</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm opacity-80">Senin &amp; Hari Libur Nasional Tutup</p>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-gold-accent uppercase">Media Sosial</span>
+            <div class="flex items-center gap-gutter-sm">
+              <a href="#instagram" aria-label="Instagram ISB Nusantara" class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#youtube" aria-label="YouTube ISB Nusantara" class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#facebook" aria-label="Facebook ISB Nusantara" class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pt-gutter-lg flex items-center justify-between">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm opacity-80">© 2026 Institut Seni dan Budaya Nusantara. Seluruh hak cipta dilindungi.</p>
+        <p data-design-text-token="mono-md" class="font-mono text-mono-md opacity-80">humas@isb.ac.id</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

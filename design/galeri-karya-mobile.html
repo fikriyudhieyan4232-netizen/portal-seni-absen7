@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Karya Mobile — Institut Seni dan Budaya Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="px-page-mobile h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../beranda-mobile/BerandaMobile.html" class="min-h-[44px] inline-flex items-center gap-gutter-sm">
+        <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="text-primary shrink-0">
+          <rect x="2" y="2" width="28" height="28" rx="2" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="16" cy="16" r="5" stroke="#C29B38" stroke-width="1.5"/>
+          <path d="M16 4V11M16 21V28M4 16H11M21 16H28" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface">ISB Nusantara</span>
+      </a>
+      <button id="menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="inline-flex items-center justify-center w-11 h-11 rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface">
+        <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+      </button>
+    </div>
+    <nav id="mobile-menu" hidden aria-label="Menu navigasi mobile" class="bg-surface-container-low border-t border-outline-variant px-page-mobile py-gutter-lg flex flex-col gap-gutter-xs">
+      <a href="../beranda-mobile/BerandaMobile.html" data-design-text-token="title-md" class="font-body text-title-md text-on-surface min-h-[44px] flex items-center">Beranda</a>
+      <a href="../galeri-karya-mobile/GaleriKaryaMobile.html" data-design-text-token="title-md" class="font-body text-title-md text-primary min-h-[44px] flex items-center">Galeri Karya</a>
+      <a href="../agenda-pameran-mobile/AgendaPameranMobile.html" data-design-text-token="title-md" class="font-body text-title-md text-on-surface min-h-[44px] flex items-center">Agenda Pameran</a>
+      <a href="../daftar-berita-mobile/DaftarBeritaMobile.html" data-design-text-token="title-md" class="font-body text-title-md text-on-surface min-h-[44px] flex items-center">Berita</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 px-page-mobile py-gutter-xl flex flex-col gap-gutter-lg">
+    <div class="flex flex-col gap-gutter-sm border-b border-outline-variant pb-gutter-lg">
+      <span data-design-text-token="label-lg" class="font-body text-label-lg text-secondary uppercase tracking-widest">Arsip &amp; Koleksi</span>
+      <h1 data-design-text-token="display-md-mobile" class="font-headline text-display-md-mobile text-on-surface">Galeri Karya Nusantara</h1>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Karya pilihan mahasiswa, dosen, dan seniman residensi.</p>
+
+      <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm" role="group" aria-label="Filter kategori karya">
+        <button type="button" data-filter="all" aria-pressed="true" class="filter-chip min-h-[44px] inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary font-body">
+          <span data-design-text-token="label-lg" class="text-label-lg">Semua</span>
+        </button>
+        <button type="button" data-filter="Lukisan" aria-pressed="false" class="filter-chip min-h-[44px] inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-body">
+          <span data-design-text-token="label-lg" class="text-label-lg">Lukisan</span>
+        </button>
+        <button type="button" data-filter="Patung" aria-pressed="false" class="filter-chip min-h-[44px] inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-body">
+          <span data-design-text-token="label-lg" class="text-label-lg">Patung</span>
+        </button>
+        <button type="button" data-filter="Tekstil" aria-pressed="false" class="filter-chip min-h-[44px] inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-body">
+          <span data-design-text-token="label-lg" class="text-label-lg">Tekstil</span>
+        </button>
+        <button type="button" data-filter="Instalasi" aria-pressed="false" class="filter-chip min-h-[44px] inline-flex items-center px-gutter-lg py-gutter-sm rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant font-body">
+          <span data-design-text-token="label-lg" class="text-label-lg">Instalasi</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 gap-gutter-lg">
+      <a href="../detail-karya-mobile/DetailKaryaMobile.html" data-category="Lukisan" class="artwork-card bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col">
+        <img src="images/karya_senja_sunda.jpg" alt="Senja di Pelabuhan Sunda" class="w-full aspect-[4/3] object-cover" />
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Senja di Pelabuhan Sunda</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Raden Kusuma</p>
+          <div class="pt-gutter-xs flex items-center justify-between border-t border-outline-variant">
+            <span data-design-text-token="label-lg" class="font-mono text-label-lg text-on-surface-variant tabular-nums">2025</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-primary">Lukisan</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../detail-karya-mobile/DetailKaryaMobile.html" data-category="Patung" class="artwork-card bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col">
+        <img src="images/karya_patung_terakota.jpg" alt="Kidung Tanah Merah" class="w-full aspect-[4/3] object-cover" />
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Kidung Tanah Merah</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Siti Aisyah Pratama</p>
+          <div class="pt-gutter-xs flex items-center justify-between border-t border-outline-variant">
+            <span data-design-text-token="label-lg" class="font-mono text-label-lg text-on-surface-variant tabular-nums">2026</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-primary">Patung</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../detail-karya-mobile/DetailKaryaMobile.html" data-category="Tekstil" class="artwork-card bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col">
+        <img src="images/karya_tenun_ikat.jpg" alt="Merangkai Benang Timor" class="w-full aspect-[4/3] object-cover" />
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Merangkai Benang Timor</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Maria Leki</p>
+          <div class="pt-gutter-xs flex items-center justify-between border-t border-outline-variant">
+            <span data-design-text-token="label-lg" class="font-mono text-label-lg text-on-surface-variant tabular-nums">2025</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-primary">Tekstil</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="../detail-karya-mobile/DetailKaryaMobile.html" data-category="Instalasi" class="artwork-card bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col">
+        <img src="images/karya_instalasi_bambu.jpg" alt="Anyam Cahaya Nusantara" class="w-full aspect-[4/3] object-cover" />
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Anyam Cahaya Nusantara</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Kolektif Studio Kriya</p>
+          <div class="pt-gutter-xs flex items-center justify-between border-t border-outline-variant">
+            <span data-design-text-token="label-lg" class="font-mono text-label-lg text-on-surface-variant tabular-nums">2026</span>
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-primary">Instalasi</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <footer class="bg-inverse-surface text-inverse-on-surface border-t border-outline-variant">
+    <div class="px-page-mobile py-section-sm flex flex-col gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-xl pb-gutter-xl border-b border-outline">
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-inverse-on-surface">Institut Seni dan Budaya Nusantara</h3>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-inverse-on-surface opacity-80">
+            Jl. Kawung Raya No. 18, Yogyakarta 55141. Pusat pendidikan seni tinggi dan galeri pamer publik.
+          </p>
+          <p data-design-text-token="label-lg" class="font-mono text-label-lg text-inverse-on-surface opacity-80 tabular-nums">
+            (0274) 551-820 • humas@isb.ac.id
+          </p>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg text-gold-accent uppercase">Navigasi</span>
+          <a href="../beranda-mobile/BerandaMobile.html" data-design-text-token="body-md" class="font-body text-body-md min-h-[44px] inline-flex items-center hover:underline">Beranda</a>
+          <a href="../galeri-karya-mobile/GaleriKaryaMobile.html" data-design-text-token="body-md" class="font-body text-body-md min-h-[44px] inline-flex items-center hover:underline">Galeri Karya</a>
+          <a href="../agenda-pameran-mobile/AgendaPameranMobile.html" data-design-text-token="body-md" class="font-body text-body-md min-h-[44px] inline-flex items-center hover:underline">Agenda Pameran</a>
+          <a href="../daftar-berita-mobile/DaftarBeritaMobile.html" data-design-text-token="body-md" class="font-body text-body-md min-h-[44px] inline-flex items-center hover:underline">Berita Kampus</a>
+        </div>
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-gold-accent uppercase">Jam Kunjungan Galeri</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md">Selasa – Minggu: 09.00 – 17.00 WIB</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md opacity-80">Senin &amp; Hari Libur Nasional Tutup</p>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg text-gold-accent uppercase">Media Sosial</span>
+            <div class="flex items-center gap-gutter-sm">
+              <a href="#instagram" aria-label="Instagram ISB Nusantara" class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#youtube" aria-label="YouTube ISB Nusantara" class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#facebook" aria-label="Facebook ISB Nusantara" class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col gap-gutter-xs">
+        <p data-design-text-token="body-md" class="font-body text-body-md opacity-80">© 2026 Institut Seni dan Budaya Nusantara. Seluruh hak cipta dilindungi.</p>
+        <p data-design-text-token="label-lg" class="font-mono text-label-lg opacity-80">humas@isb.ac.id</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (btn && menu) {
+        btn.addEventListener('click', function () {
+          var isHidden = menu.hasAttribute('hidden');
+          if (isHidden) { menu.removeAttribute('hidden'); btn.setAttribute('aria-expanded', 'true'); }
+          else { menu.setAttribute('hidden', ''); btn.setAttribute('aria-expanded', 'false'); }
+        });
+      }
+      var chips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.artwork-card');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var filter = chip.getAttribute('data-filter');
+          chips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-primary', 'text-on-primary');
+            c.classList.add('bg-surface-container-lowest', 'text-on-surface', 'border', 'border-outline-variant');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'border', 'border-outline-variant');
+          chip.classList.add('bg-primary', 'text-on-primary');
+          cards.forEach(function (card) {
+            if (filter === 'all' || card.getAttribute('data-category') === filter) card.removeAttribute('hidden');
+            else card.setAttribute('hidden', '');
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

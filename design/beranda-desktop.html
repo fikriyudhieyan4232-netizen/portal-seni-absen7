@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Institut Seni dan Budaya Nusantara</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" src="tailwind.config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1240px] mx-auto px-page-desktop h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-gutter-md">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true" class="text-primary shrink-0">
+          <rect x="2" y="2" width="28" height="28" rx="2" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="16" cy="16" r="5" stroke="#C29B38" stroke-width="1.5"/>
+          <path d="M16 4V11M16 21V28M4 16H11M21 16H28" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <div class="flex flex-col">
+          <span data-design-text-token="title-md" class="font-body text-title-md text-on-surface leading-tight">Institut Seni &amp; Budaya Nusantara</span>
+          <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Portal Akademik &amp; Galeri</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi utama" class="flex items-center gap-gutter-xl">
+        <a href="../beranda-desktop/BerandaDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-primary border-b-2 border-primary pb-1">Beranda</a>
+        <a href="../galeri-karya-desktop/GaleriKaryaDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Galeri Karya</a>
+        <a href="../agenda-pameran-desktop/AgendaPameranDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Agenda Pameran</a>
+        <a href="../daftar-berita-desktop/DaftarBeritaDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Berita</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="max-w-[1240px] mx-auto px-page-desktop py-section-lg">
+      <div class="grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-8 h-1 bg-gold-accent inline-block"></span>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-secondary uppercase tracking-widest">Galeri &amp; Akademi Seni</span>
+          </div>
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-on-surface text-balance">
+            Merawat Warisan, Mencipta Masa Depan
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+            Ruang temu bagi calon mahasiswa, perupa, dan masyarakat umum untuk menyelami kekayaan seni rupa, kriya, dan pertunjukan Nusantara dalam perspektif modern.
+          </p>
+          <div class="flex items-center gap-gutter-md pt-gutter-sm">
+            <!-- COMPONENT: button-with-icon -->
+            <a
+              href="../galeri-karya-desktop/GaleriKaryaDesktop.html"
+              data-component-id="button-with-icon"
+              data-component-type="button"
+              data-component-variant="with-icon"
+              class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md rounded-sm font-body hover:bg-primary-container transition-colors duration-state-change"
+            >
+              <span data-design-text-token="label-lg" class="text-label-lg">Lihat Galeri</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+            <!-- COMPONENT: button-secondary -->
+            <a
+              href="../agenda-pameran-desktop/AgendaPameranDesktop.html"
+              data-component-id="button-secondary"
+              data-component-type="button"
+              data-component-variant="secondary"
+              class="inline-flex items-center justify-center gap-gutter-sm bg-surface-container-lowest text-on-surface border border-outline-variant px-gutter-lg py-gutter-md rounded-sm font-body hover:border-primary hover:text-primary transition-colors duration-state-change"
+            >
+              <span data-design-text-token="label-lg" class="text-label-lg">Agenda Pameran</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-span-7">
+          <figure class="bg-surface-container-lowest border border-outline-variant p-gutter-md rounded-sm">
+            <img
+              src="images/hero_gallery.jpg"
+              alt="Ruang pamer utama Galeri Institut Seni dan Budaya Nusantara dengan patung terakota dan lukisan kontemporer"
+              class="w-full aspect-[16/10] object-cover rounded-sm"
+            />
+            <figcaption class="pt-gutter-sm flex items-center justify-between text-on-surface-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Sayap Timur Galeri Utama — Pameran Tetap Nusantara</span>
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md tabular-nums">2026</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Nusantara Kawung Divider -->
+    <div class="max-w-[1240px] mx-auto px-page-desktop">
+      <div class="flex items-center gap-gutter-md">
+        <div class="h-px flex-1 bg-outline-variant"></div>
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true" class="text-gold-accent shrink-0">
+          <path d="M14 2C16.5 7 21 11.5 26 14C21 16.5 16.5 21 14 26C11.5 21 7 16.5 2 14C7 11.5 11.5 7 14 2Z" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="14" cy="14" r="2.5" fill="#7E2416"/>
+        </svg>
+        <div class="h-px flex-1 bg-outline-variant"></div>
+      </div>
+    </div>
+
+    <!-- Sambutan Rektor -->
+    <section class="max-w-[1240px] mx-auto px-page-desktop py-section-lg">
+      <div class="grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-4">
+          <div class="bg-surface-container-low border border-outline-variant p-gutter-md rounded-sm">
+            <img
+              src="images/rektor_portrait.jpg"
+              alt="Potret Prof. Dr. Ratna Kusumawardhani, M.Sn., Rektor Institut Seni dan Budaya Nusantara"
+              class="w-full aspect-[3/4] object-cover rounded-sm"
+            />
+          </div>
+        </div>
+        <div class="col-span-8 flex flex-col gap-gutter-md pl-gutter-lg">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase tracking-widest">Sambutan Rektor</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface text-balance">
+            “Seni adalah jembatan ingatan kolektif sekaligus laboratorium masa depan bangsa.”
+          </h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+            Selamat datang di Institut Seni dan Budaya Nusantara. Kami percaya bahwa pendidikan seni tidak berhenti di ruang kelas, melainkan hidup melalui pameran terbuka, riset material tradisi, dan dialog aktif bersama masyarakat.
+          </p>
+          <div class="pt-gutter-sm border-t border-outline-variant max-w-md">
+            <p data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Prof. Dr. Ratna Kusumawardhani, M.Sn.</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Rektor Institut Seni dan Budaya Nusantara</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Berita & Pengumuman -->
+    <section class="bg-surface-container-low border-y border-outline-variant py-section-lg">
+      <div class="max-w-[1240px] mx-auto px-page-desktop">
+        <div class="grid grid-cols-12 gap-gutter-xl">
+          <!-- Berita Terbaru (8 cols) -->
+          <div class="col-span-8 flex flex-col gap-gutter-lg">
+            <div class="flex items-end justify-between border-b border-outline-variant pb-gutter-md">
+              <div>
+                <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase tracking-widest">Warta Kampus</span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Berita Terbaru</h2>
+              </div>
+              <a href="../daftar-berita-desktop/DaftarBeritaDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-primary hover:underline">Semua Berita</a>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-lg items-stretch">
+              <a
+                href="../detail-berita-desktop/DetailBeritaDesktop.html"
+                data-component-id="card-interactive"
+                data-component-type="card"
+                data-component-variant="interactive"
+                class="group bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full hover:border-primary transition-colors duration-state-change"
+              >
+                <img src="images/berita_simposium.jpg" alt="Simposium Keramik Nusantara 2026" class="w-full aspect-[16/10] object-cover" />
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">18 Desember 2026</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary transition-colors">Simposium Keramik &amp; Tanah Liat Nusantara Digelar di Studio Utama</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">Mengundang 14 perupa dan akademisi Asia Tenggara untuk mengulas teknik pembakaran tradisional.</p>
+                </div>
+              </a>
+
+              <a
+                href="../detail-berita-desktop/DetailBeritaDesktop.html"
+                data-component-id="card-interactive"
+                data-component-type="card"
+                data-component-variant="interactive"
+                class="group bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full hover:border-primary transition-colors duration-state-change"
+              >
+                <img src="images/karya_tenun_ikat.jpg" alt="Arsip Tenun Ikat Timor" class="w-full aspect-[16/10] object-cover" />
+                <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">04 Desember 2026</span>
+                  <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary transition-colors">Hibah Riset Digitalisasi Motif Tenun Ikat Timur</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">Laboratorium Kriya meluncurkan katalog terbuka 120 pola tenun pewarna alam.</p>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <!-- Pengumuman (4 cols) -->
+          <div class="col-span-4 flex flex-col gap-gutter-lg">
+            <div class="border-b border-outline-variant pb-gutter-md">
+              <span data-design-text-token="label-md" class="font-body text-label-md text-secondary uppercase tracking-widest">Informasi Resmi</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Pengumuman</h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-primary uppercase">Penerimaan Mahasiswa Baru</span>
+                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Jadwal Uji Portofolio Tahun 2027</h3>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">Batas Unggah: 31 Januari 2027</p>
+              </article>
+
+              <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-secondary uppercase">Beasiswa</span>
+                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Beasiswa Residensi Studio Seniman Muda Nusantara</h3>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">Dibuka hingga 15 Februari 2027</p>
+              </article>
+
+              <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant uppercase">Layanan Galeri</span>
+                <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Jam Kunjungan Umum Galeri Utama Selama Pameran</h3>
+                <p data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">Selasa–Minggu, 09.00–17.00 WIB</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visi & Misi -->
+    <section class="max-w-[1240px] mx-auto px-page-desktop py-section-lg">
+      <div class="grid grid-cols-12 gap-gutter-xl">
+        <div class="col-span-5 flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase tracking-widest">Arah Lembaga</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md text-on-surface text-balance">Visi &amp; Misi Institut</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+            Menjadi pusat unggulan pendidikan, penciptaan, dan pengkajian seni budaya Nusantara yang berakar pada kearifan lokal serta relevan di panggung global.
+          </p>
+        </div>
+        <div class="col-span-7 grid grid-cols-2 gap-gutter-lg">
+          <div class="bg-surface-container-lowest border border-outline-variant p-gutter-lg rounded-sm flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">auto_stories</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Pelestarian Kritis</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">Mendokumentasikan dan mengkaji teknik kriya, karawitan, serta seni rupa tradisi secara ilmiah.</p>
+          </div>
+          <div class="bg-surface-container-lowest border border-outline-variant p-gutter-lg rounded-sm flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">palette</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Penciptaan Inovatif</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">Mendorong eksplorasi lintas disiplin antara medium tradisional dan praktik seni kontemporer.</p>
+          </div>
+          <div class="bg-surface-container-lowest border border-outline-variant p-gutter-lg rounded-sm flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">museum</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Galeri Terbuka</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">Menghadirkan pameran kuratorial berkala yang dapat diakses gratis oleh pelajar dan masyarakat umum.</p>
+          </div>
+          <div class="bg-surface-container-lowest border border-outline-variant p-gutter-lg rounded-sm flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">public</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Jejaring Budaya</h3>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">Membangun kolaborasi residensi seniman, pertukaran mahasiswa, dan pameran internasional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Studi & Fasilitas -->
+    <section id="program-studi" class="bg-surface-container-low border-y border-outline-variant py-section-lg">
+      <div class="max-w-[1240px] mx-auto px-page-desktop flex flex-col gap-section-sm">
+        <!-- Program Studi -->
+        <div class="flex flex-col gap-gutter-lg">
+          <div class="flex items-end justify-between">
+            <div>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase tracking-widest">Akademik</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Program Studi</h2>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Jenjang Sarjana (S1) &amp; Magister (S2)</span>
+          </div>
+          <div class="grid grid-cols-4 gap-gutter-lg items-stretch">
+            <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">Program Sarjana (S1)</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Seni Rupa Murni</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Lukis, patung, seni grafis, dan instalasi ruang.</p>
+              </div>
+            </article>
+            <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">Program Sarjana (S1)</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Kriya Nusantara</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tekstil batik-tenun, keramik terakota, logam, dan kayu.</p>
+              </div>
+            </article>
+            <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">Program Sarjana (S1)</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Desain Komunikasi Visual</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tipografi editorial, ilustrasi buku, dan media pameran.</p>
+              </div>
+            </article>
+            <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-secondary">Sarjana (S1) &amp; Magister (S2)</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Seni Pertunjukan</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Tari tradisional-kontemporer, karawitan, dan tata panggung.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Fasilitas -->
+        <div class="flex flex-col gap-gutter-lg pt-gutter-lg border-t border-outline-variant">
+          <div>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-secondary uppercase tracking-widest">Ruang Penciptaan</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Fasilitas Kampus &amp; Studio</h2>
+          </div>
+          <div class="grid grid-cols-4 gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">gallery_thumbnail</span>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Galeri Pamer Utama</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Ruang pamer berstandar museum seluas 1.800 m² terbuka untuk publik.</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">deployed_code</span>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Studio Keramik &amp; Terakota</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Dilengkapi tungku pembakaran gas dan kayu bersuhu tinggi.</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">texture</span>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Laboratorium Tenun</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Alat tenun gedogan, ATBM, dan kebun pewarna alam Nusantara.</p>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="material-symbols-outlined text-primary text-[24px]" aria-hidden="true">theater_comedy</span>
+              <h3 data-design-text-token="title-md" class="font-body text-title-md text-on-surface">Pendopo Pertunjukan</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Panggung akustik kayu jati berkapasitas 450 penonton.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cuplikan Galeri Karya -->
+    <section class="max-w-[1240px] mx-auto px-page-desktop py-section-lg">
+      <div class="flex items-end justify-between mb-gutter-xl">
+        <div>
+          <span data-design-text-token="label-md" class="font-body text-label-md text-primary uppercase tracking-widest">Koleksi Pilihan</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Cuplikan Galeri Karya</h2>
+        </div>
+        <a
+          href="../galeri-karya-desktop/GaleriKaryaDesktop.html"
+          data-component-id="button-secondary"
+          data-component-type="button"
+          data-component-variant="secondary"
+          class="inline-flex items-center gap-gutter-sm bg-surface-container-lowest text-on-surface border border-outline-variant px-gutter-lg py-gutter-sm rounded-sm font-body hover:border-primary hover:text-primary transition-colors duration-state-change"
+        >
+          <span data-design-text-token="label-lg" class="text-label-lg">Jelajahi Semua Karya</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-3 gap-gutter-xl items-stretch">
+        <a
+          href="../detail-karya-desktop/DetailKaryaDesktop.html"
+          data-component-id="card-interactive"
+          data-component-type="card"
+          data-component-variant="interactive"
+          class="group bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full hover:border-primary transition-colors duration-state-change"
+        >
+          <img src="images/karya_senja_sunda.jpg" alt="Lukisan Senja di Pelabuhan Sunda" class="w-full aspect-[4/3] object-cover" />
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary transition-colors">Senja di Pelabuhan Sunda</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Raden Kusuma</p>
+            </div>
+            <div class="pt-gutter-sm flex items-center justify-between border-t border-outline-variant">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">2025</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Lukisan</span>
+            </div>
+          </div>
+        </a>
+
+        <a
+          href="../detail-karya-desktop/DetailKaryaDesktop.html"
+          data-component-id="card-interactive"
+          data-component-type="card"
+          data-component-variant="interactive"
+          class="group bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full hover:border-primary transition-colors duration-state-change"
+        >
+          <img src="images/karya_patung_terakota.jpg" alt="Patung Kidung Tanah Merah" class="w-full aspect-[4/3] object-cover" />
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary transition-colors">Kidung Tanah Merah</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Siti Aisyah Pratama</p>
+            </div>
+            <div class="pt-gutter-sm flex items-center justify-between border-t border-outline-variant">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">2026</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Patung</span>
+            </div>
+          </div>
+        </a>
+
+        <a
+          href="../detail-karya-desktop/DetailKaryaDesktop.html"
+          data-component-id="card-interactive"
+          data-component-type="card"
+          data-component-variant="interactive"
+          class="group bg-surface-container-lowest border border-outline-variant rounded-sm overflow-hidden flex flex-col h-full hover:border-primary transition-colors duration-state-change"
+        >
+          <img src="images/karya_instalasi_bambu.jpg" alt="Instalasi Anyam Cahaya" class="w-full aspect-[4/3] object-cover" />
+          <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+            <div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface group-hover:text-primary transition-colors">Anyam Cahaya Nusantara</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Kolektif Studio Kriya</p>
+            </div>
+            <div class="pt-gutter-sm flex items-center justify-between border-t border-outline-variant">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">2026</span>
+              <span data-design-text-token="label-md" class="font-body text-label-md text-primary">Instalasi</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- Agenda Pameran -->
+    <section class="bg-surface-container-low border-t border-outline-variant py-section-lg">
+      <div class="max-w-[1240px] mx-auto px-page-desktop">
+        <div class="flex items-end justify-between mb-gutter-xl">
+          <div>
+            <span data-design-text-token="label-md" class="font-body text-label-md text-secondary uppercase tracking-widest">Jadwal Galeri</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Agenda Pameran</h2>
+          </div>
+          <a href="../agenda-pameran-desktop/AgendaPameranDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-primary hover:underline">Lihat Semua Agenda</a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span data-component-id="badge-berlangsung" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-variant text-primary">
+                  <span data-design-text-token="label-sm" class="text-label-sm">Berlangsung</span>
+                </span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">15 Des 2026 – 15 Jan 2027</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Jejak Terakota: Dialog Tanah &amp; Api</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Galeri Pamer Utama, Sayap Timur</p>
+            </div>
+            <a href="../detail-pameran-desktop/DetailPameranDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>Lihat Detail Pameran</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span data-component-id="badge-akan-datang" data-component-type="badge" data-component-variant="warning" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-secondary-container text-on-secondary-container">
+                  <span data-design-text-token="label-sm" class="text-label-sm">Akan Datang</span>
+                </span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">10–28 Feb 2027</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Benang Merah: Retrospektif Tenun</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Paviliun Kriya Lantai 2</p>
+            </div>
+            <a href="../detail-pameran-desktop/DetailPameranDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>Lihat Detail Pameran</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span data-component-id="badge-selesai" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-surface-container-high text-on-surface-variant border border-outline-variant">
+                  <span data-design-text-token="label-sm" class="text-label-sm">Selesai</span>
+                </span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">2–20 Nov 2026</span>
+              </div>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Pameran Tugas Akhir Angkatan LXII</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Aula Seni Rupa &amp; Taman Patung</p>
+            </div>
+            <a href="../detail-pameran-desktop/DetailPameranDesktop.html" data-design-text-token="label-lg" class="font-body text-label-lg text-primary hover:underline inline-flex items-center gap-gutter-xs">
+              <span>Lihat Arsip Pameran</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-inverse-surface text-inverse-on-surface border-t border-outline-variant">
+    <div class="max-w-[1240px] mx-auto px-page-desktop py-section-sm">
+      <div class="grid grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
+        <div class="col-span-5 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-inverse-on-surface">Institut Seni dan Budaya Nusantara</h3>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-inverse-on-surface opacity-80 max-w-sm">
+            Jl. Kawung Raya No. 18, Yogyakarta 55141. Pusat pendidikan seni tinggi dan galeri pamer publik.
+          </p>
+          <p data-design-text-token="mono-md" class="font-mono text-mono-md text-inverse-on-surface opacity-80 tabular-nums">
+            (0274) 551-820 • humas@isb.ac.id
+          </p>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-body text-label-md text-gold-accent uppercase">Navigasi</span>
+          <a href="../beranda-desktop/BerandaDesktop.html" data-design-text-token="body-sm" class="font-body text-body-sm hover:underline">Beranda</a>
+          <a href="../galeri-karya-desktop/GaleriKaryaDesktop.html" data-design-text-token="body-sm" class="font-body text-body-sm hover:underline">Galeri Karya</a>
+          <a href="../agenda-pameran-desktop/AgendaPameranDesktop.html" data-design-text-token="body-sm" class="font-body text-body-sm hover:underline">Agenda Pameran</a>
+          <a href="../daftar-berita-desktop/DaftarBeritaDesktop.html" data-design-text-token="body-sm" class="font-body text-body-sm hover:underline">Berita Kampus</a>
+        </div>
+        <div class="col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-gold-accent uppercase">Jam Kunjungan Galeri</span>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm">Selasa – Minggu: 09.00 – 17.00 WIB</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm opacity-80">Senin &amp; Hari Libur Nasional Tutup</p>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-body text-label-md text-gold-accent uppercase">Media Sosial</span>
+            <div class="flex items-center gap-gutter-sm">
+              <a href="#instagram" aria-label="Instagram ISB Nusantara" class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#youtube" aria-label="YouTube ISB Nusantara" class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="#facebook" aria-label="Facebook ISB Nusantara" class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M15 3h-3a4 4 0 0 0-4 4v3H5v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pt-gutter-lg flex items-center justify-between">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm opacity-80">© 2026 Institut Seni dan Budaya Nusantara. Seluruh hak cipta dilindungi.</p>
+        <p data-design-text-token="mono-md" class="font-mono text-mono-md opacity-80">humas@isb.ac.id</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
