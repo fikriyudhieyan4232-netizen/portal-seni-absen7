@@ -1,15 +1,28 @@
-@props([
-    'address' => 'Jl. Kawung Raya No. 18, Yogyakarta 55141. Pusat pendidikan seni tinggi dan galeri pamer publik.',
-    'phone' => '(0274) 551-820',
-    'email' => 'humas@isb.ac.id',
-    'hoursPrimary' => 'Selasa – Minggu: 09.00 – 17.00 WIB',
-    'hoursClosed' => 'Senin & Hari Libur Nasional Tutup',
-    'instagramUrl' => '#instagram',
-    'youtubeUrl' => '#youtube',
-    'facebookUrl' => '#facebook',
-])
-
 @php
+    $settings = \Illuminate\Support\Facades\Schema::hasTable('settings')
+        ? \App\Models\Setting::getValues([
+            'site_name',
+            'contact_address',
+            'contact_phone',
+            'contact_email',
+            'gallery_hours',
+            'gallery_closed',
+            'social_instagram',
+            'social_youtube',
+            'social_facebook',
+        ])
+        : [];
+
+    $siteName = $settings['site_name'] ?? 'Institut Seni dan Budaya Nusantara';
+    $address = $settings['contact_address'] ?? 'Jl. Kawung Raya No. 18, Yogyakarta 55141. Pusat pendidikan seni tinggi dan galeri pamer publik.';
+    $phone = $settings['contact_phone'] ?? '(0274) 551-820';
+    $email = $settings['contact_email'] ?? 'humas@isb.ac.id';
+    $hoursPrimary = $settings['gallery_hours'] ?? 'Selasa – Minggu: 09.00 – 17.00 WIB';
+    $hoursClosed = $settings['gallery_closed'] ?? 'Senin & Hari Libur Nasional Tutup';
+    $instagramUrl = $settings['social_instagram'] ?? '#instagram';
+    $youtubeUrl = $settings['social_youtube'] ?? '#youtube';
+    $facebookUrl = $settings['social_facebook'] ?? '#facebook';
+
     $footerLinks = [
         [
             'label' => 'Beranda',
@@ -17,15 +30,15 @@
         ],
         [
             'label' => 'Galeri Karya',
-            'href' => Route::has('artworks.index') ? route('artworks.index') : url('/#galeri-karya'),
+            'href' => Route::has('artworks.index') ? route('artworks.index') : url('/galeri'),
         ],
         [
             'label' => 'Agenda Pameran',
-            'href' => Route::has('exhibitions.index') ? route('exhibitions.index') : url('/#agenda-pameran'),
+            'href' => Route::has('exhibitions.index') ? route('exhibitions.index') : url('/pameran'),
         ],
         [
             'label' => 'Berita Kampus',
-            'href' => Route::has('news.index') ? route('news.index') : url('/#berita'),
+            'href' => Route::has('news.index') ? route('news.index') : url('/berita'),
         ],
     ];
 @endphp
@@ -35,7 +48,7 @@
         <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-outline">
             <div class="md:col-span-5 flex flex-col gap-gutter-sm">
                 <h2 class="font-headline text-headline-sm text-inverse-on-surface">
-                    Institut Seni dan Budaya Nusantara
+                    {{ $siteName }}
                 </h2>
                 <p class="font-body text-body-md lg:text-body-sm text-inverse-on-surface opacity-80 max-w-sm">
                     {{ $address }}
@@ -69,6 +82,8 @@
                     <div class="flex items-center gap-gutter-sm">
                         <a
                             href="{{ $instagramUrl }}"
+                            target="_blank"
+                            rel="noopener noreferrer"
                             aria-label="Instagram ISB Nusantara"
                             class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors duration-state-change ease-state-change"
                         >
@@ -80,6 +95,8 @@
                         </a>
                         <a
                             href="{{ $youtubeUrl }}"
+                            target="_blank"
+                            rel="noopener noreferrer"
                             aria-label="YouTube ISB Nusantara"
                             class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors duration-state-change ease-state-change"
                         >
@@ -90,6 +107,8 @@
                         </a>
                         <a
                             href="{{ $facebookUrl }}"
+                            target="_blank"
+                            rel="noopener noreferrer"
                             aria-label="Facebook ISB Nusantara"
                             class="w-11 h-11 inline-flex items-center justify-center rounded-sm border border-outline text-inverse-on-surface hover:border-gold-accent hover:text-gold-accent transition-colors duration-state-change ease-state-change"
                         >
@@ -104,7 +123,7 @@
 
         <div class="pt-gutter-lg flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-xs">
             <p class="font-body text-body-md lg:text-body-sm opacity-80">
-                © {{ date('Y') }} Institut Seni dan Budaya Nusantara. Seluruh hak cipta dilindungi.
+                © {{ date('Y') }} {{ $siteName }}. Seluruh hak cipta dilindungi.
             </p>
             <p class="font-mono text-label-lg lg:text-mono-md opacity-80">
                 {{ $email }}

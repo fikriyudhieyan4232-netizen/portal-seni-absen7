@@ -84,6 +84,25 @@ class Exhibition extends Model
     }
 
     /**
+     * Format the exhibition date range in readable Indonesian format.
+     */
+    public function formattedDateRange(): string
+    {
+        $start = $this->start_date?->copy()->locale('id');
+        $end = $this->end_date?->copy()->locale('id');
+
+        if (! $start || ! $end) {
+            return '';
+        }
+
+        if ($start->year === $end->year && $start->month === $end->month) {
+            return $start->day . '–' . $end->translatedFormat('j M Y');
+        }
+
+        return $start->translatedFormat('j M Y') . ' – ' . $end->translatedFormat('j M Y');
+    }
+
+    /**
      * Scope only published exhibitions.
      */
     public function scopePublished(Builder $query): Builder
