@@ -96,10 +96,10 @@ class Exhibition extends Model
         }
 
         if ($start->year === $end->year && $start->month === $end->month) {
-            return $start->day . '–' . $end->translatedFormat('j M Y');
+            return $start->day.'–'.$end->translatedFormat('j M Y');
         }
 
-        return $start->translatedFormat('j M Y') . ' – ' . $end->translatedFormat('j M Y');
+        return $start->translatedFormat('j M Y').' – '.$end->translatedFormat('j M Y');
     }
 
     /**

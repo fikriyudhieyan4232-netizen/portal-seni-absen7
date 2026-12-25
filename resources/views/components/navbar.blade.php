@@ -21,6 +21,14 @@
             'active' => Route::has('news.index') && request()->routeIs('news.*'),
         ],
     ];
+
+    if (auth()->check()) {
+        $navItems[] = [
+            'label' => 'Admin',
+            'href' => route('admin.dashboard'),
+            'active' => request()->routeIs('admin.*'),
+        ];
+    }
 @endphp
 
 <header
