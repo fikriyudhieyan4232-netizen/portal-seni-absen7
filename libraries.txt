@@ -1,0 +1,21 @@
+== composer ==
+fakerphp/faker             1.24.1  Faker is a PHP library that generates fake data for you.
+laravel/framework          13.49.0 The Laravel Framework.
+laravel/pail               1.3.0   Easily delve into your Laravel application's log files directly from the command line.
+laravel/pao                1.1.7   Agent-optimized output for PHP testing tools
+laravel/pint               1.33.0  An opinionated code formatter for PHP.
+laravel/tinker             3.2.0   Powerful REPL for the Laravel framework.
+league/flysystem-aws-s3-v3 3.0.0   AWS S3 filesystem adapter for Flysystem.
+mockery/mockery            1.6.15  Mockery is a simple yet flexible PHP mock object framework
+nunomaduro/collision       8.10.0  Cli error handling for console/command-line PHP applications.
+phpunit/phpunit            12.5.50 The PHP Unit Testing framework.
+== npm ==
+portal-seni-Absen7@ C:\Teknik Informatika Semester 3\IMK\UAS\portal-seni-Absen7
+Gö£GöÇGöÇ UNMET OPTIONAL DEPENDENCY @laravel/multiplex@^0.4.1
+Gö£GöÇGöÇ @tailwindcss/vite@4.3.5
+Gö£GöÇGöÇ alpinejs@3.17.6
+Gö£GöÇGöÇ concurrently@10.1.0
+Gö£GöÇGöÇ laravel-vite-plugin@3.2.2
+Gö£GöÇGöÇ tailwindcss@4.3.5
+GööGöÇGöÇ vite@8.4.6
+
