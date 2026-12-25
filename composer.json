@@ -39,6 +39,7 @@
         }
     },
     "scripts": {
+        "vercel": "Aws\\Script\\Composer\\Composer::removeUnusedServices",
         "pre-autoload-dump": "Aws\\Script\\Composer\\Composer::removeUnusedServices",
         "setup": [
             "composer install",
