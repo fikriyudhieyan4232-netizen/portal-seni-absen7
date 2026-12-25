@@ -130,7 +130,7 @@
                         <div class="mt-gutter-sm">
                             <label class="font-body text-label-md text-on-surface">Gambar Saat Ini</label>
                             <img
-                                src="{{ asset($artwork->image_path) }}"
+                                src="{{ image_url($artwork->image_path) }}"
                                 alt="{{ $artwork->title }}"
                                 class="w-32 h-32 object-cover rounded-sm border border-outline-variant mt-gutter-xs"
                             />

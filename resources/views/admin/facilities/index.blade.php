@@ -38,7 +38,7 @@
                                 <td class="px-gutter-md py-gutter-sm">
                                     @if ($facility->image_path)
                                         <img
-                                            src="{{ asset($facility->image_path) }}"
+                                            src="{{ image_url($facility->image_path) }}"
                                             alt="{{ $facility->name }}"
                                             class="w-16 h-16 object-cover rounded-sm"
                                         />

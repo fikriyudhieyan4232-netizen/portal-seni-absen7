@@ -116,7 +116,7 @@
                         <div class="mt-gutter-sm">
                             <label class="font-body text-label-md text-on-surface">Poster Saat Ini</label>
                             <img
-                                src="{{ asset($exhibition->poster_path) }}"
+                                src="{{ image_url($exhibition->poster_path) }}"
                                 alt="{{ $exhibition->title }}"
                                 class="w-48 h-32 object-cover rounded-sm border border-outline-variant mt-gutter-xs"
                             />

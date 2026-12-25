@@ -41,7 +41,7 @@
                                 <td class="px-gutter-md py-gutter-sm">
                                     @if ($exhibition->poster_path)
                                         <img
-                                            src="{{ asset($exhibition->poster_path) }}"
+                                            src="{{ image_url($exhibition->poster_path) }}"
                                             alt="{{ $exhibition->title }}"
                                             class="w-16 h-16 object-cover rounded-sm"
                                         />
