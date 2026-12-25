@@ -44,7 +44,7 @@
                 <figure class="bg-surface-container-lowest border border-outline-variant p-gutter-sm lg:p-gutter-md rounded-sm">
                     @if (! empty($settings['hero_image']))
                         <img
-                            src="{{ asset($settings['hero_image']) }}"
+                            src="{{ image_url($settings['hero_image']) }}"
                             alt="Ruang pamer utama Galeri {{ $settings['site_name'] ?? 'Institut Seni dan Budaya Nusantara' }}"
                             class="w-full aspect-[4/3] lg:aspect-[16/10] object-cover rounded-sm"
                         />
@@ -81,7 +81,7 @@
                 <div class="bg-surface-container-low border border-outline-variant p-gutter-sm lg:p-gutter-md rounded-sm">
                     @if (! empty($settings['rector_photo']))
                         <img
-                            src="{{ asset($settings['rector_photo']) }}"
+                            src="{{ image_url($settings['rector_photo']) }}"
                             alt="Potret {{ $settings['rector_name'] ?? 'Rektor Institut Seni dan Budaya Nusantara' }}"
                             class="w-full aspect-[4/3] lg:aspect-[3/4] object-cover object-top rounded-sm"
                         />

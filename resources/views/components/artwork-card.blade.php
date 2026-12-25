@@ -7,7 +7,7 @@
     <div class="overflow-hidden bg-surface-container-low">
         @if ($artwork->image_path)
             <img
-                src="{{ asset($artwork->image_path) }}"
+                src="{{ image_url($artwork->image_path) }}"
                 alt="{{ $artwork->title }} oleh {{ $artwork->artist_name }}"
                 class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]"
             />

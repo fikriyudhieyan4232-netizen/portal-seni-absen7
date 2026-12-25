@@ -15,7 +15,7 @@ return [
     |
     */
 
-    'default' => env('CACHE_STORE', 'database'),
+    'default' => env('CACHE_STORE', 'file'),
 
     /*
     |--------------------------------------------------------------------------
@@ -49,8 +49,8 @@ return [
 
         'file' => [
             'driver' => 'file',
-            'path' => storage_path('framework/cache/data'),
-            'lock_path' => storage_path('framework/cache/locks'),
+            'path' => env('CACHE_FILE_PATH', '/tmp/laravel/framework/cache/data'),
+            'lock_path' => env('CACHE_FILE_LOCK_PATH', '/tmp/laravel/framework/cache/locks'),
         ],
 
         'storage' => [

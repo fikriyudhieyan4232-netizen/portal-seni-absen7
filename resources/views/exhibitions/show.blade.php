@@ -20,7 +20,7 @@
                 <div class="lg:col-span-5">
                     <div class="bg-surface-container-lowest border border-outline-variant p-gutter-sm lg:p-gutter-md rounded-sm">
                         <img
-                            src="{{ asset($exhibition->poster_path) }}"
+                            src="{{ image_url($exhibition->poster_path) }}"
                             alt="Poster resmi pameran {{ $exhibition->title }}"
                             class="w-full aspect-[3/4] object-cover rounded-sm"
                         />

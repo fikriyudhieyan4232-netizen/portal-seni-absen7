@@ -33,7 +33,7 @@
             @if ($article->image_path)
                 <figure class="bg-surface-container-lowest border border-outline-variant p-gutter-sm lg:p-gutter-md rounded-sm">
                     <img
-                        src="{{ asset($article->image_path) }}"
+                        src="{{ image_url($article->image_path) }}"
                         alt="{{ $article->title }}"
                         class="w-full aspect-[16/9] object-cover rounded-sm"
                     />

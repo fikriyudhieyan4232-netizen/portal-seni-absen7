@@ -23,7 +23,7 @@
                         @if ($exhibition->poster_path)
                             <div class="lg:col-span-3">
                                 <img
-                                    src="{{ asset($exhibition->poster_path) }}"
+                                    src="{{ image_url($exhibition->poster_path) }}"
                                     alt="Poster Pameran {{ $exhibition->title }}"
                                     class="w-full aspect-[4/3] lg:aspect-[3/4] object-cover rounded-sm border border-outline-variant"
                                 />

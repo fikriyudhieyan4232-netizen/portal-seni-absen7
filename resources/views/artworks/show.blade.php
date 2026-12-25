@@ -19,7 +19,7 @@
                 <div class="bg-surface-container-lowest border border-outline-variant p-gutter-sm lg:p-gutter-lg rounded-sm">
                     @if ($artwork->image_path)
                         <img
-                            src="{{ asset($artwork->image_path) }}"
+                            src="{{ image_url($artwork->image_path) }}"
                             alt="{{ $artwork->title }} oleh {{ $artwork->artist_name }}"
                             class="w-full aspect-[4/3] object-cover rounded-sm"
                         />

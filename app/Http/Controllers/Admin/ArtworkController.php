@@ -6,8 +6,10 @@ use App\Http\Controllers\Controller;
 use App\Http\Requests\Admin\ArtworkRequest;
 use App\Models\Artwork;
 use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\UploadedFile;
+use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Str;
 use Illuminate\View\View;
-use Symfony\Component\HttpFoundation\File\UploadedFile;
 
 class ArtworkController extends Controller
 {
@@ -101,34 +103,23 @@ class ArtworkController extends Controller
     }
 
     /**
-     * Upload an image to public/images and return its public path.
+     * Unggah gambar ke disk FILESYSTEM_DISK dan kembalikan jalur penyimpanan.
      */
     private function uploadImage(UploadedFile $file): string
     {
-        $directory = public_path('images');
+        $filename = 'img_'.Str::uuid().'.'.$file->getClientOriginalExtension();
 
-        if (! is_dir($directory)) {
-            mkdir($directory, 0755, true);
-        }
-
-        $filename = uniqid('img_', true).'.'.$file->getClientOriginalExtension();
-
-        $file->move($directory, $filename);
-
-        return 'images/'.$filename;
+        return Storage::disk(config('filesystems.default'))
+            ->putFileAs('uploads/images', $file, $filename);
     }
 
     /**
-     * Delete an image from public storage if it exists.
+     * Hapus gambar dari disk FILESYSTEM_DISK jika ada.
      */
     private function deleteImage(?string $path): void
     {
-        if (! blank($path) && str_starts_with($path, 'images/')) {
-            $fullPath = public_path($path);
-
-            if (file_exists($fullPath)) {
-                unlink($fullPath);
-            }
+        if (! blank($path)) {
+            Storage::disk(config('filesystems.default'))->delete($path);
         }
     }
 }

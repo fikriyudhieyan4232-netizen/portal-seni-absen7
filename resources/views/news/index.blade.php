@@ -19,7 +19,7 @@
                 @if ($featured->image_path)
                     <div class="lg:col-span-7 overflow-hidden bg-surface-container">
                         <img
-                            src="{{ asset($featured->image_path) }}"
+                                    src="{{ image_url($featured->image_path) }}"
                             alt="{{ $featured->title }}"
                             class="w-full h-full aspect-[16/10] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]"
                         />
@@ -59,7 +59,7 @@
                             @if ($article->image_path)
                                 <div class="overflow-hidden bg-surface-container">
                                     <img
-                                        src="{{ asset($article->image_path) }}"
+                                        src="{{ image_url($article->image_path) }}"
                                         alt="{{ $article->title }}"
                                         class="w-full aspect-[16/10] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.03]"
                                     />
