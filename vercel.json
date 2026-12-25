@@ -1,5 +1,6 @@
 {
     "version": 2,
+    "fluid": false,
     "builds": [
         {
             "src": "api/index.php",
